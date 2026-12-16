@@ -61,6 +61,8 @@ jobs:
 
     # ステップ7: MkDocsサイトをビルド（site/ディレクトリに生成される）
     - name: Build MkDocs
+      env:
+        LINK_PASSWORD: ${{ secrets.LINK_PASSWORD }}
       run: mkdocs build
 
     # ステップ8: GitHub Pagesの設定

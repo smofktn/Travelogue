@@ -46,5 +46,7 @@ Desktop.ini
 .codex
 
 # --- 環境ファイル ---
-# (必要なら自分で `.env.example` を作成)
 .env
+.env.*
+!.env.example
+encryptcontent.cache

@@ -7,6 +7,7 @@
 - Travels: 各旅行（1旅＝1ページ）を保存
 - Museums: 博物館・美術館・動物園・水族館などの記録
 - [Gallery](Gallery/index.md): 旅先の写真を眺める
+- [Link](Link/index.md): パスワード付きのリンク集
 
 ## 目次
 

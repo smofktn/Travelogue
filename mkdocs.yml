@@ -1,4 +1,6 @@
 site_name: Travelogue
+hooks:
+  - hooks/link_password.py
 markdown_extensions:
   - attr_list
   - md_in_html
@@ -13,4 +15,23 @@ theme:
 plugins:
   search:
     lang: 'ja'
+  encryptcontent:
+    # プラグインの既定キャッシュはパスワードを保存するため無効化する。
+    cache_file: ''
+    search_index: encrypted
+    webcrypto: true
+    remember_keys: false
+    remember_password: false
+    sharelinks: false
+    title_prefix: ''
+    summary: 'リンク集を開くにはパスワードを入力してください。'
+    placeholder: 'パスワード'
+    password_button: true
+    password_button_text: '開く'
+    decryption_failure_message: 'パスワードが違います。'
+    encryption_info_message: ''
+    input_class: 'md-input'
+    button_class: 'md-button md-button--primary'
+    encrypted_something:
+      md-nav--secondary: [nav, class]
 
